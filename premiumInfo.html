@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w8lex8gzl7");
+    </script>
+    <title>Premium Analysis | PoseTek Surf</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" rel="stylesheet" />
+    <style>
+        :root {
+            --primary: #07161f;
+            --secondary: #0d3b3e;
+            --accent: #2dd4bf;
+            --accent-light: #7df9d4;
+            --text-light: #ffffff;
+            --text-muted: rgba(255, 255, 255, 0.7);
+            --card-bg: rgba(255, 255, 255, 0.08);
+            --card-border: rgba(255, 255, 255, 0.1);
+            --transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: rgba(45, 212, 191, 0.2); }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-light);
+            background-color: var(--primary);
+            min-height: 100vh;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 80% 60% at 20% 10%, rgba(45, 212, 191, 0.08), transparent),
+                radial-gradient(ellipse 60% 50% at 80% 80%, rgba(45, 212, 191, 0.05), transparent);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            background: rgba(7, 16, 22, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, var(--text-light), var(--accent-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-decoration: none;
+        }
+
+        .home-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 10px;
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .home-btn:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: var(--accent);
+        }
+
+        main {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-eyebrow {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            background: rgba(45, 212, 191, 0.12);
+            border: 1px solid rgba(45, 212, 191, 0.3);
+            padding: 0.3rem 0.9rem;
+            border-radius: 20px;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.75rem;
+            font-weight: 800;
+            margin-bottom: 0.85rem;
+            letter-spacing: -1px;
+            line-height: 1.15;
+            background: linear-gradient(135deg, #ffffff 30%, var(--accent-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            max-width: 480px;
+            margin: 0 auto;
+            line-height: 1.7;
+            font-weight: 400;
+        }
+
+        .features-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .feature-section {
+            display: flex;
+            align-items: stretch;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: var(--transition);
+            min-height: 480px;
+        }
+
+        .feature-section:hover {
+            border-color: rgba(45, 212, 191, 0.45);
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+            transform: translateY(-3px);
+        }
+
+        .feature-section.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .feature-image {
+            flex: 0 0 58%;
+            max-width: 58%;
+            background: rgba(0, 0, 0, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .feature-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center;
+            display: block;
+        }
+
+        .feature-text {
+            flex: 1;
+            padding: 2.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .feature-tag {
+            display: inline-block;
+            background: rgba(45, 212, 191, 0.18);
+            border: 1px solid rgba(45, 212, 191, 0.4);
+            color: var(--accent-light);
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 0.25rem 0.8rem;
+            border-radius: 20px;
+            margin-bottom: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            width: fit-content;
+        }
+
+        .feature-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: rgba(45, 212, 191, 0.18);
+            font-family: 'Poppins', sans-serif;
+            line-height: 1;
+            margin-bottom: 0.4rem;
+        }
+
+        .feature-text h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.45rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: var(--text-light);
+        }
+
+        .feature-text p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.75;
+        }
+
+        .feature-text p strong {
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        .feature-bullets {
+            list-style: none;
+            margin-top: 0.85rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .feature-bullets li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        .feature-bullets li::before {
+            content: '';
+            flex-shrink: 0;
+            width: 6px;
+            height: 6px;
+            margin-top: 0.45em;
+            border-radius: 50%;
+            background: var(--accent-light);
+        }
+
+        @media (max-width: 640px) {
+            .feature-section,
+            .feature-section.reverse {
+                flex-direction: column;
+            }
+            .feature-image {
+                flex: none;
+                width: 100%;
+                max-width: 100%;
+                min-height: 240px;
+            }
+            .feature-text {
+                padding: 1.5rem;
+            }
+            .feature-number {
+                font-size: 2.5rem;
+            }
+        }
+
+        .pricing-section {
+            background: linear-gradient(145deg, rgba(45, 212, 191, 0.15), rgba(45, 212, 191, 0.05));
+            border: 1px solid rgba(45, 212, 191, 0.3);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .pricing-section h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent-light);
+            margin: 0.5rem 0 1rem;
+        }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <a href="#" id="headerHomeLink" class="logo">PoseTek</a>
+        <a href="#" id="headerHomeBtn" class="home-btn">
+            <span class="material-symbols-outlined" style="font-size:1.2rem;">home</span>
+            Home
+        </a>
+    </header>
+
+    <main>
+        <div id="mainContent" class="main-content">
+            <section class="hero">
+                <span class="hero-eyebrow">PoseTek Premium</span>
+                <h1>Premium Analysis</h1>
+                <p>Pro-level pose analysis, athlete overlays, and a personalized development plan &mdash; all in one.</p>
+            </section>
+
+            <section class="features-list">
+                <div class="feature-section">
+                    <div class="feature-image">
+                        <img src="images/analysiskick.PNG" alt="Kick Analysis">
+                    </div>
+                    <div class="feature-text">
+                        <span class="feature-tag">Technique</span>
+                        <div class="feature-number">01</div>
+                        <h3>Kick Analysis</h3>
+                        <p>Full biomechanical breakdown powered by AI, tuned for real waves—refine power, position, and timing.</p>
+                        <ul class="feature-bullets">
+                            <li>Backswing, contact &amp; follow-through phases isolated with joint angles</li>
+                            <li>Elite athlete overlay with D1-level coaching cues</li>
+                            <li>Personalized tips on how to kick like the pros</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="feature-section reverse">
+                    <div class="feature-image">
+                        <img src="images/developmentplan.PNG" alt="Individual Development Plan">
+                    </div>
+                    <div class="feature-text">
+                        <span class="feature-tag">Growth</span>
+                        <div class="feature-number">02</div>
+                        <h3>Development Plan</h3>
+                        <p>A coach-built plan delivered straight to your PoseTek profile.</p>
+                        <ul class="feature-bullets">
+                            <li>Focus Areas targeting your specific weaknesses</li>
+                            <li>Drills assigned directly to your profile</li>
+                            <li>Goal Progress tracking tied to real session data</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="feature-section">
+                    <div class="feature-image">
+                        <img src="images/jumpanalysis.PNG" alt="Jump Analysis">
+                    </div>
+                    <div class="feature-text">
+                        <span class="feature-tag">Performance</span>
+                        <div class="feature-number">03</div>
+                        <h3>Jump Analysis</h3>
+                        <p>Frame-by-frame 2D &amp; 3D pose breakdown across every rep.</p>
+                        <ul class="feature-bullets">
+                            <li>5 joint angles tracked at Coil, Mid-Extension, Takeoff &amp; Peak Height</li>
+                            <li>Jump height measured directly from your pose data</li>
+                            <li>Overlay your reps against each other or elite athletes</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="feature-section reverse">
+                    <div class="feature-image">
+                        <img src="images/sprintBreakdown.png" alt="Sprint Analysis">
+                    </div>
+                    <div class="feature-text">
+                        <span class="feature-tag">Speed</span>
+                        <div class="feature-number">04</div>
+                        <h3>Sprint Analysis</h3>
+                        <p>Real-time biomechanical breakdown of every sprint rep &mdash; from first step to top speed.</p>
+                        <ul class="feature-bullets">
+                            <li>Velocity, acceleration, stride frequency &amp; stride length charted frame-by-frame</li>
+                            <li>Joint angle tracking: click any joint on the pose to graph angles over time</li>
+                            <li>Pro Overlay lets you run side-by-side with Usain Bolt, Mbappé &amp; other elites</li>
+                            <li>Live stats panel: current speed, avg velocity, distance, max acceleration &amp; more</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="pricing-section">
+                <h2>Interested in Premium?</h2>
+                <p style="color: var(--text-muted); margin: 0.75rem 0 1.25rem;">Our online checkout is coming soon. In the meantime, reach out directly to get set up.</p>
+                <div style="display:flex; flex-direction:column; gap:0.75rem; align-items:center;">
+                    <a href="tel:9256997655" style="display:inline-flex; align-items:center; gap:0.6rem; padding:0.85rem 1.75rem; background:linear-gradient(135deg,var(--accent),#56a07a); color:#fff; border-radius:12px; font-weight:700; font-size:1rem; text-decoration:none; box-shadow:0 4px 16px rgba(45, 212, 191,0.4); transition:var(--transition);">
+                        <span class="material-symbols-outlined" style="font-size:1.2rem;">call</span>
+                        (925) 699-7655
+                    </a>
+                    <a href="mailto:dylank@posetek.net" style="display:inline-flex; align-items:center; gap:0.6rem; padding:0.85rem 1.75rem; background:var(--card-bg); border:1px solid var(--card-border); color:var(--text-light); border-radius:12px; font-weight:600; font-size:0.95rem; text-decoration:none; transition:var(--transition);">
+                        <span class="material-symbols-outlined" style="font-size:1.2rem;">mail</span>
+                        dylank@posetek.net
+                    </a>
+                </div>
+                <p style="color:var(--text-muted); font-size:0.82rem; margin-top:1.25rem;">We&rsquo;ll get back to you within 24 hours to complete your sign-up.</p>
+            </section>
+        </div>
+
+    </main>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore-compat.js"></script>
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyBSfyXyhmD4kYGRSg-jOmGeLeOO8hX0-Gs",
+            authDomain: "kickai-69dd0.firebaseapp.com",
+            projectId: "kickai-69dd0",
+            storageBucket: "kickai-69dd0.firebasestorage.app",
+            messagingSenderId: "839600313930",
+            appId: "1:839600313930:web:13b1e94c2c540561e3f8b3",
+            measurementId: "G-RX99K62ZEH"
+        };
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.firestore();
+
+        const params = new URLSearchParams(window.location.search);
+        const playerDocId = params.get('player');
+
+        function buildHomeUrl() {
+            if (playerDocId) {
+                return 'profile.html?userType=player&player=' + encodeURIComponent(playerDocId);
+            }
+            return 'kickai.html';
+        }
+
+        document.getElementById('headerHomeLink').href = buildHomeUrl();
+        document.getElementById('headerHomeBtn').href = buildHomeUrl();
+    </script>
+
+    <footer style="text-align:center;padding:1.5rem;font-size:0.82rem;color:rgba(255,255,255,0.4);border-top:1px solid rgba(255,255,255,0.08);margin-top:2rem;">
+        © 2026 PoseTek &nbsp;·&nbsp; <a href="privacy.html" style="color:#2dd4bf;text-decoration:none;">Privacy Policy</a>
+    </footer>
+</body>
+</html>
